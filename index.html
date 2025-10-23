@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diego Ibarra</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header class="animated">
+            <a href="#" class="logo">Portfolio</a>
+
+            <!-- Mobile menu button -->
+            <button class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false">
+                <i class="ri-menu-line"></i>
+                <span class="sr-only">Open menu</span>
+            </button>
+
+            <nav id="primary-navigation" class="navbar">
+                <a href="#" class="active">Home</a>
+                <a href="#">About</a>
+                <a href="#">Portfolio</a>
+                <a href="#">Service</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+
+        <section class="home animated">
+            <div class="home-img">
+                <div class="img-box">
+                    <img src="ll.png" alt="Profile photo" />
+                </div>
+            </div>
+
+            <div class="home-detail">
+                <h1>Diego Ibarra</h1>
+                <h2>Software Engineer</h2>
+                <p>
+                    I’m a Software Engineer graduating from the University of Texas at Dallas in December 2025, with a
+                    strong foundation in backend development, systems programming, and full-stack web applications. My
+                    experience spans Java, Python, C/C++, and JavaScript/React. I enjoy tackling complex challenges and
+                    building reliable, secure, and user-friendly solutions.
+                </p>
+
+                <div class="download-social">
+                    <a href="#" class="btn">Download Resume</a>
+                    <div class="social-icons">
+                        <a href="#"><i class="ri-github-fill"></i></a>
+                        <a href="#"><i class="ri-linkedin-box-fill"></i></a>
+                        <a href="#"><i class="ri-twitter-x-fill"></i></a>
+                        <a href="#"><i class="ri-youtube-fill"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        const btn = document.querySelector('.menu-toggle');
+        const nav = document.getElementById('primary-navigation');
+
+        btn.addEventListener('click', () => {
+            const isOpen = nav.classList.toggle('open');
+            btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            btn.innerHTML = isOpen
+                ? '<i class="ri-close-line"></i><span class="sr-only">Close menu</span>'
+                : '<i class="ri-menu-line"></i><span class="sr-only">Open menu</span>';
+        });
+    </script>
+</body>
+
+</html>
