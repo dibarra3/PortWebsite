@@ -213,14 +213,6 @@ header {
     color: #fff;
 }
 
-.btn,
-.btn:visited,
-.btn:active,
-.btn:focus {
-    background: #fff;
-    color:#333;
-}
-
 .home-detail .social-icons a {
     display: inline-flex;
     padding: 8px;
