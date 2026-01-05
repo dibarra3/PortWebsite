@@ -325,3 +325,22 @@ header {
         font-size: 13px;
     }
 }
+
+.resume-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn.secondary {
+    background: transparent;
+    color: hsl(0, 0%, 100%);
+    box-shadow: none;
+    border: 2px solid hsl(0, 0%, 100%);
+}
+
+.btn.secondary:hover {
+    background: hsl(0, 0%, 100%);
+    color: hsl(0, 0%, 20%)
+}

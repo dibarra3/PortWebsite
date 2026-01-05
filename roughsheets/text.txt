@@ -1,4 +1,4 @@
-I’m a Software Engineer graduating from the University of Texas at Dallas in December 2025, with a strong foundation in
+I’m a Software Engineer graduate from the University of Texas at Dallas, with a strong foundation in
                 backend development, systems programming, and full-stack web applications. My experience spans Java, Python, C/C++, and
                 JavaScript/React, with projects ranging from operating system schedulers and client-server applications to Unity-based
                 games and interactive dashboards. I enjoy tackling complex technical challenges, learning new technologies, and building
